@@ -1,0 +1,10 @@
+ccxt
+pandas
+numpy
+scikit-learn
+aiohttp
+python-dotenv
+ratelimit
+
+# Optional (for Windows notifications)
+win10toast; platform_system == "Windows"
