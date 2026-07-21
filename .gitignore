@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+metrics.json
+arbitrage_metrics.json
+*.log
+.DS_Store

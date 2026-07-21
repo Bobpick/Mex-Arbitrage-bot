@@ -1,0 +1,19 @@
+{
+  "exchange_ids": ["bitrue", "ascendex", "lbank"],
+  "polling_interval": 60,
+  "sandbox_mode": true,
+  "wallet_addresses": {
+    "lbank": "Use your own",
+    "bitrue": "Use your own",
+    "ascendex": "Use your own"
+  },
+  "risk": {
+    "max_risk_per_trade": 0.01,
+    "max_daily_loss_usdt": 50.0,
+    "max_consecutive_losses": 5,
+    "min_profit_after_fees_pct": 0.3,
+    "max_position_size_mex": 40000000,
+    "slippage_tolerance_pct": 0.5,
+    "enable_circuit_breakers": true
+  }
+}
